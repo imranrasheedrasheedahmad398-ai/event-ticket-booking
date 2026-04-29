@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="../cssfile/mycssfile.css">
+  <script src="../Jsfile/myfile.js"></script>
+</head>
+
+<body>
+
+<div class="header center"><h2>Book Ticket</h2></div>
+
+<div class="navbar center">
+  <a href="../index.html">Home</a>
+  <a href="Events.html">Events</a>
+  <a href="Contact.html">Contact</a>
+</div>
+
+<div class="card center">
+
+<h3>Select Seat</h3>
+
+<div class="seat-row">
+<button class="btn btn-small seat" onclick="selectSeat(this)">A1</button>
+<button class="btn btn-small seat" onclick="selectSeat(this)">A2</button>
+<button class="btn btn-small seat" onclick="selectSeat(this)">A3</button>
+</div>
+
+<div class="seat-row">
+<button class="btn btn-small seat" onclick="selectSeat(this)">B1</button>
+<button class="btn btn-small seat" onclick="selectSeat(this)">B2</button>
+<button class="btn btn-small seat" onclick="selectSeat(this)">B3</button>
+</div>
+
+<br>
+<button class="btn btn-primary" onclick="confirmBooking()">Confirm Booking</button>
+
+</div>
+
+</body>
+</html>
